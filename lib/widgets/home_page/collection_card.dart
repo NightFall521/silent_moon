@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:silent_moon/pages/login/main/bottom_navbar_pages/course_page.dart';
+import 'package:silent_moon/pages/main/bottom_navbar_pages/course_page.dart';
 
 class CollectionCard extends StatelessWidget {
   const CollectionCard({

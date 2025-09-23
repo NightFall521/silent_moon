@@ -1,8 +1,8 @@
 import 'package:flutter/gestures.dart';
 import 'package:flutter/material.dart';
-import 'package:silent_moon/pages/login/main/datetime_selection_page.dart';
-import 'package:silent_moon/pages/login/main/welcome_page.dart';
 import 'package:silent_moon/pages/login/signup_page.dart';
+import 'package:silent_moon/pages/main/datetime_selection_page.dart';
+import 'package:silent_moon/pages/main/welcome_page.dart';
 import 'package:silent_moon/widgets/buttons/back_arrow_button.dart';
 import 'package:silent_moon/widgets/buttons/button.dart';
 import 'package:silent_moon/widgets/buttons/button_with_icon.dart';
