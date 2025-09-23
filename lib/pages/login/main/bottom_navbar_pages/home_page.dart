@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:silent_moon/widgets/genre_card.dart';
-import 'package:silent_moon/widgets/home_page/collection_card.dart';
-import 'package:silent_moon/widgets/svg_widget.dart';
+import 'package:silent_moon/widgets/home_page/home_upper_row.dart';
+import 'package:silent_moon/widgets/intro_page/logo.dart';
 
 class HomePage extends StatelessWidget {
   const HomePage({super.key});
@@ -16,35 +16,9 @@ class HomePage extends StatelessWidget {
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                Padding(
-                  padding: const EdgeInsets.all(30.0),
-                  child: Row(
-                    mainAxisAlignment: MainAxisAlignment.center,
-                    children: [
-                      Text(
-                        "Silent",
-
-                        style: TextStyle(
-                          fontWeight: FontWeight.bold,
-                          fontSize: 16,
-                          letterSpacing: 3,
-                        ),
-                      ),
-                      SizedBox(width: 10),
-                      SvgWidget(svgPath: "assets/logo.svg"),
-                      SizedBox(width: 10),
-                      Text(
-                        "Moon",
-
-                        style: TextStyle(
-                          fontWeight: FontWeight.bold,
-                          fontSize: 16,
-                          letterSpacing: 3,
-                        ),
-                      ),
-                    ],
-                  ),
-                ),
+                //logo
+                Padding(padding: const EdgeInsets.all(30.0), child: LogoLine()),
+                // text
                 Text(
                   "Good Morning, Afsar",
                   style: TextStyle(fontWeight: FontWeight.bold, fontSize: 28),
@@ -58,32 +32,9 @@ class HomePage extends StatelessWidget {
                   ),
                 ),
                 SizedBox(height: 20),
-                Row(
-                  spacing: 20,
-                  children: [
-                    Expanded(
-                      flex: 1,
-                      child: CollectionCard(
-                        title: "Basics",
-                        category: "COURSE",
-                        color: Color(0xFF8E97FD),
-                        isDark: true,
-                        pngPath: "assets/a/apple.png",
-                      ),
-                    ),
-                    Expanded(
-                      flex: 1,
-                      child: CollectionCard(
-                        title: "Relaxation",
-                        category: "MUSIC",
-                        color: Color(0xFFFFC97E),
-                        isDark: false,
-                        pngPath: "assets/a/relax.png",
-                      ),
-                    ),
-                  ],
-                ),
-
+                //the upper row
+                HomeUpperRow(),
+                // Daily Thought
                 Container(
                   margin: EdgeInsets.symmetric(vertical: 20),
                   padding: EdgeInsets.symmetric(horizontal: 30),

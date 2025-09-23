@@ -1,8 +1,8 @@
 import 'package:flutter/gestures.dart';
 import 'package:flutter/material.dart';
 import 'package:silent_moon/pages/login/main/topics_page.dart';
-import 'package:silent_moon/widgets/button.dart';
-import 'package:silent_moon/widgets/button_with_icon.dart';
+import 'package:silent_moon/widgets/buttons/button.dart';
+import 'package:silent_moon/widgets/buttons/button_with_icon.dart';
 import 'package:silent_moon/widgets/text_field.dart';
 
 class SignupPage extends StatelessWidget {

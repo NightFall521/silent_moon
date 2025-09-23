@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 import 'package:silent_moon/pages/login/main/main_page.dart';
-import 'package:silent_moon/widgets/button.dart';
+import 'package:silent_moon/widgets/buttons/button.dart';
 
 class WelcomePage extends StatelessWidget {
   const WelcomePage({super.key});

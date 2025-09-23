@@ -2,7 +2,7 @@ import 'package:flutter/gestures.dart';
 import 'package:flutter/material.dart';
 import 'package:silent_moon/pages/login/login_page.dart';
 import 'package:silent_moon/pages/login/signup_page.dart';
-import 'package:silent_moon/widgets/button.dart';
+import 'package:silent_moon/widgets/buttons/button.dart';
 
 class IntroBottomPart extends StatelessWidget {
   const IntroBottomPart({super.key});

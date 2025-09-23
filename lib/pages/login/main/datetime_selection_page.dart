@@ -1,6 +1,6 @@
 import 'package:flutter/gestures.dart';
 import 'package:flutter/material.dart';
-import 'package:silent_moon/widgets/button.dart';
+import 'package:silent_moon/widgets/buttons/button.dart';
 
 class DatetimeSelectionPage extends StatelessWidget {
   const DatetimeSelectionPage({super.key});
