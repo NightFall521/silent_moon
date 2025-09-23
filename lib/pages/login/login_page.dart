@@ -34,12 +34,13 @@ class LoginPage extends StatelessWidget {
                   icon: Icon(Icons.arrow_back),
                 ),
               ),
-              SizedBox(height: 28),
-              Text(
-                "Welcome Back!",
-                style: TextStyle(fontWeight: FontWeight.bold, fontSize: 28),
+              Expanded(
+                flex: 10,
+                child: Text(
+                  "Welcome Back!",
+                  style: TextStyle(fontWeight: FontWeight.bold, fontSize: 28),
+                ),
               ),
-              SizedBox(height: 23),
               ButtonWithIcon(
                 text: "CONTINUE WITH FACEBOOK",
                 color: Color(0xFF7583CA),
@@ -51,15 +52,17 @@ class LoginPage extends StatelessWidget {
                 textColor: Colors.black,
                 logoPath: "assets/logos/google.svg",
               ),
-              Padding(
-                padding: const EdgeInsets.symmetric(vertical: 30.0),
-                child: Text(
-                  "OR LOG IN WITH EMAIL",
-                  style: TextStyle(
-                    color: Color(0xFFA1A4B2),
-                    fontWeight: FontWeight.bold,
-                    fontSize: 14,
-                    letterSpacing: 0.7,
+              Expanded(
+                flex: 8,
+                child: Center(
+                  child: Text(
+                    "OR LOG IN WITH EMAIL",
+                    style: TextStyle(
+                      color: Color(0xFFA1A4B2),
+                      fontWeight: FontWeight.bold,
+                      fontSize: 14,
+                      letterSpacing: 0.7,
+                    ),
                   ),
                 ),
               ),
@@ -93,32 +96,35 @@ class LoginPage extends StatelessWidget {
                 ),
                 child: Text("Forgot Password?"),
               ),
-              SizedBox(height: 90),
-              Text.rich(
-                TextSpan(
-                  text: "DON'T HAVE AN ACCOUNT? ",
-                  style: TextStyle(fontWeight: FontWeight.w500, fontSize: 14),
-                  children: [
-                    TextSpan(
-                      text: "SIGN UP",
-                      style: TextStyle(
-                        color: Color(0xFF7583CA), // Figma purple
-                        fontWeight: FontWeight.w500,
-                        fontSize: 14,
+              Expanded(flex: 9, child: SizedBox()),
+              Padding(
+                padding: const EdgeInsets.all(8.0),
+                child: Text.rich(
+                  TextSpan(
+                    text: "DON'T HAVE AN ACCOUNT? ",
+                    style: TextStyle(fontWeight: FontWeight.w500, fontSize: 14),
+                    children: [
+                      TextSpan(
+                        text: "SIGN UP",
+                        style: TextStyle(
+                          color: Color(0xFF7583CA), // Figma purple
+                          fontWeight: FontWeight.w500,
+                          fontSize: 14,
+                        ),
+                        recognizer:
+                            TapGestureRecognizer()
+                              ..onTap = () {
+                                Navigator.of(context).push(
+                                  MaterialPageRoute(
+                                    builder: (context) => SignupPage(),
+                                  ),
+                                );
+                              },
                       ),
-                      recognizer:
-                          TapGestureRecognizer()
-                            ..onTap = () {
-                              Navigator.of(context).push(
-                                MaterialPageRoute(
-                                  builder: (context) => SignupPage(),
-                                ),
-                              );
-                            },
-                    ),
-                  ],
+                    ],
+                  ),
+                  textAlign: TextAlign.center,
                 ),
-                textAlign: TextAlign.center,
               ),
             ],
           ),

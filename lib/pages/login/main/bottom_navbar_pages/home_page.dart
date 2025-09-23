@@ -61,19 +61,25 @@ class HomePage extends StatelessWidget {
                 Row(
                   spacing: 20,
                   children: [
-                    CollectionCard(
-                      title: "Basics",
-                      category: "COURSE",
-                      color: Color(0xFF8E97FD),
-                      isDark: true,
-                      pngPath: "assets/a/apple.png",
+                    Expanded(
+                      flex: 1,
+                      child: CollectionCard(
+                        title: "Basics",
+                        category: "COURSE",
+                        color: Color(0xFF8E97FD),
+                        isDark: true,
+                        pngPath: "assets/a/apple.png",
+                      ),
                     ),
-                    CollectionCard(
-                      title: "Relaxation",
-                      category: "MUSIC",
-                      color: Color(0xFFFFC97E),
-                      isDark: false,
-                      pngPath: "assets/a/relax.png",
+                    Expanded(
+                      flex: 1,
+                      child: CollectionCard(
+                        title: "Relaxation",
+                        category: "MUSIC",
+                        color: Color(0xFFFFC97E),
+                        isDark: false,
+                        pngPath: "assets/a/relax.png",
+                      ),
                     ),
                   ],
                 ),

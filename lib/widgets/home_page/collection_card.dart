@@ -60,7 +60,7 @@ class CollectionCard extends StatelessWidget {
               color: color,
             ),
             child: Row(
-              spacing: 20,
+              mainAxisAlignment: MainAxisAlignment.spaceBetween,
               children: [
                 Text(
                   "3-10 MIN",

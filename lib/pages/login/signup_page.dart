@@ -32,12 +32,15 @@ class SignupPage extends StatelessWidget {
                   icon: Icon(Icons.arrow_back),
                 ),
               ),
-              SizedBox(height: 28),
-              Text(
-                "Create your account ",
-                style: TextStyle(fontWeight: FontWeight.bold, fontSize: 28),
+              Expanded(
+                flex: 10,
+                child: Center(
+                  child: Text(
+                    "Create your account ",
+                    style: TextStyle(fontWeight: FontWeight.bold, fontSize: 28),
+                  ),
+                ),
               ),
-              SizedBox(height: 23),
               ButtonWithIcon(
                 text: "CONTINUE WITH FACEBOOK",
                 color: Color(0xFF7583CA),
@@ -49,15 +52,17 @@ class SignupPage extends StatelessWidget {
                 textColor: Colors.black,
                 logoPath: "assets/logos/google.svg",
               ),
-              Padding(
-                padding: const EdgeInsets.symmetric(vertical: 30.0),
-                child: Text(
-                  "OR LOG IN WITH EMAIL",
-                  style: TextStyle(
-                    color: Color(0xFFA1A4B2),
-                    fontWeight: FontWeight.bold,
-                    fontSize: 14,
-                    letterSpacing: 0.7,
+              Expanded(
+                flex: 8,
+                child: Center(
+                  child: Text(
+                    "OR SIGN UP WITH EMAIL",
+                    style: TextStyle(
+                      color: Color(0xFFA1A4B2),
+                      fontWeight: FontWeight.bold,
+                      fontSize: 14,
+                      letterSpacing: 0.7,
+                    ),
                   ),
                 ),
               ),

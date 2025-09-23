@@ -17,37 +17,40 @@ class TextFieldWidget extends StatelessWidget {
   Widget build(BuildContext context) {
     return Padding(
       padding: const EdgeInsets.all(10.0),
-      child: TextFormField(
-        decoration: InputDecoration(
-          filled: true, // enables background color
-          fillColor: Colors.grey[300],
-          border: OutlineInputBorder(
-            borderRadius: BorderRadius.circular(12),
-            borderSide: BorderSide.none,
-          ),
-          contentPadding: EdgeInsets.symmetric(
-            vertical: 22,
-            horizontal: 16,
-          ), // control height/padding
-          hintText: hintText,
-          suffixIcon:
-              (!isPassword && !isSignup)
-                  ? null
-                  : isPassword
-                  ? IconButton(
-                    onPressed: () {
-                      // isHidden.toggle();
-                    },
-                    icon:
-                    // Obx(() {
-                    // return (isHidden.obj.value)
-                    Icon(FontAwesomeIcons.solidEye),
-                  )
-                  : isValid
-                  ? Icon(FontAwesomeIcons.check, color: Colors.green)
-                  : Icon(FontAwesomeIcons.xmark, color: Colors.red),
+      child: ConstrainedBox(
+        constraints: BoxConstraints(minHeight: 56, maxHeight: 64),
+        child: TextFormField(
+          decoration: InputDecoration(
+            filled: true, // enables background color
+            fillColor: Colors.grey[300],
+            border: OutlineInputBorder(
+              borderRadius: BorderRadius.circular(12),
+              borderSide: BorderSide.none,
+            ),
+            contentPadding: EdgeInsets.symmetric(
+              vertical: 18,
+              horizontal: 16,
+            ), // control height/padding
+            hintText: hintText,
+            suffixIcon:
+                (!isPassword && !isSignup)
+                    ? null
+                    : isPassword
+                    ? IconButton(
+                      onPressed: () {
+                        // isHidden.toggle();
+                      },
+                      icon:
+                      // Obx(() {
+                      // return (isHidden.obj.value)
+                      Icon(FontAwesomeIcons.solidEye),
+                    )
+                    : isValid
+                    ? Icon(FontAwesomeIcons.check, color: Colors.green)
+                    : Icon(FontAwesomeIcons.xmark, color: Colors.red),
 
-          // }),
+            // }),
+          ),
         ),
       ),
     );

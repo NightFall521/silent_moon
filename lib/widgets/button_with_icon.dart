@@ -17,12 +17,12 @@ class ButtonWithIcon extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Padding(
-      padding: const EdgeInsets.all(10.0),
+      padding: const EdgeInsets.all(8.0),
       child: ElevatedButton(
         style: ElevatedButton.styleFrom(
           backgroundColor: color,
           shape: StadiumBorder(side: BorderSide(color: Colors.black12)),
-          minimumSize: Size(MediaQuery.of(context).size.width * 0.8, 63),
+          minimumSize: Size(MediaQuery.of(context).size.width * 0.8, 60),
           elevation: 0,
         ),
         onPressed: () {},
