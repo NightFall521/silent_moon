@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_svg/flutter_svg.dart';
 import 'package:silent_moon/widgets/course_page/stats.dart';
+import 'package:silent_moon/widgets/course_page/sun_cover.dart';
 import 'package:silent_moon/widgets/course_page/voice_collection_widget.dart';
 
 class CoursePage extends StatelessWidget {
@@ -13,28 +13,9 @@ class CoursePage extends StatelessWidget {
         body: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            Expanded(
-              flex: 24,
-              child: Container(
-                decoration: BoxDecoration(
-                  gradient: LinearGradient(
-                    begin: Alignment.topCenter,
-                    end: Alignment.bottomCenter,
-                    colors: [
-                      Colors.amber[700]!,
-                      Colors.black.withOpacity(
-                        0.7,
-                      ), // Adjust opacity for desired vignette
-                    ],
-                  ),
-                ),
-                child: SvgPicture.asset(
-                  "assets/a/happy_sun.svg",
-                  fit: BoxFit.cover,
-                ),
-              ),
-            ),
-
+            // sun cover
+            Expanded(flex: 24, child: SunCover()),
+            //upper texts
             Expanded(
               flex: 25,
               child: Column(
@@ -79,6 +60,7 @@ class CoursePage extends StatelessWidget {
                             ),
                           ),
                         ),
+                        //the reactions with numbers
                         Row(
                           mainAxisAlignment: MainAxisAlignment.spaceBetween,
                           children: [
@@ -100,6 +82,7 @@ class CoursePage extends StatelessWidget {
                 ],
               ),
             ),
+            // the bottom part where there is the voice content
             Expanded(flex: 28, child: VoiceCollectionWidget()),
           ],
         ),

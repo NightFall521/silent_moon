@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:silent_moon/widgets/genre_card.dart';
+import 'package:silent_moon/widgets/home_page/genre_row.dart';
+import 'package:silent_moon/widgets/home_page/home_tab_play_container.dart';
 import 'package:silent_moon/widgets/home_page/home_upper_row.dart';
 import 'package:silent_moon/widgets/intro_page/logo.dart';
 
@@ -35,51 +36,8 @@ class HomePage extends StatelessWidget {
                 //the upper row
                 HomeUpperRow(),
                 // Daily Thought
-                Container(
-                  margin: EdgeInsets.symmetric(vertical: 20),
-                  padding: EdgeInsets.symmetric(horizontal: 30),
-                  height: 95,
-                  width: double.infinity,
-                  decoration: BoxDecoration(
-                    color: Color(0xFF3F414E),
-                    borderRadius: BorderRadius.circular(10),
-                  ),
-                  child: Row(
-                    crossAxisAlignment: CrossAxisAlignment.center,
-                    mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                    children: [
-                      Column(
-                        mainAxisAlignment: MainAxisAlignment.center,
-                        crossAxisAlignment: CrossAxisAlignment.start,
-                        children: [
-                          Text(
-                            "Daily Thought",
-                            style: TextStyle(
-                              color: Colors.white,
-                              fontWeight: FontWeight.bold,
-                              fontSize: 18,
-                            ),
-                          ),
-                          Text(
-                            "MEDITATION - 3-10 MIN",
-                            style: TextStyle(
-                              color: Colors.white,
-                              fontWeight: FontWeight.w500,
-                              fontSize: 11,
-                            ),
-                          ),
-                        ],
-                      ),
-                      IconButton(
-                        onPressed: () {},
-                        style: IconButton.styleFrom(
-                          backgroundColor: Colors.white,
-                        ),
-                        icon: Icon(Icons.play_arrow),
-                      ),
-                    ],
-                  ),
-                ),
+                HomeTabPlayContainer(),
+
                 Padding(
                   padding: const EdgeInsets.symmetric(vertical: 10.0),
                   child: Text(
@@ -87,21 +45,7 @@ class HomePage extends StatelessWidget {
                     style: TextStyle(fontWeight: FontWeight.w500, fontSize: 24),
                   ),
                 ),
-                // GenreCard(),
-                SizedBox(
-                  height: 200,
-                  child: ListView.builder(
-                    itemCount: 4,
-                    shrinkWrap: true,
-                    scrollDirection: Axis.horizontal,
-                    itemBuilder:
-                        (context, index) => GenreCard(
-                          title: "Focus",
-                          pngPath:
-                              "assets/a/${index.isOdd ? "focus" : "happiness"}.png",
-                        ),
-                  ),
-                ),
+                GenreRow(),
               ],
             ),
           ),

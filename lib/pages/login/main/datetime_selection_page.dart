@@ -2,6 +2,8 @@ import 'package:flutter/gestures.dart';
 import 'package:flutter/material.dart';
 import 'package:silent_moon/widgets/buttons/button.dart';
 
+// this is a selection page for the times of notifications...
+// copied just the layout, half complete
 class DatetimeSelectionPage extends StatelessWidget {
   const DatetimeSelectionPage({super.key});
 

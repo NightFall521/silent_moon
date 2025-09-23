@@ -3,6 +3,7 @@ import 'package:flutter_svg/flutter_svg.dart';
 import 'package:silent_moon/widgets/intro_page/intro_bottom_part.dart';
 import 'package:silent_moon/widgets/intro_page/logo.dart';
 
+// first page that shows
 class IntroPage extends StatelessWidget {
   const IntroPage({super.key});
 

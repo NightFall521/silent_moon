@@ -1,16 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:font_awesome_flutter/font_awesome_flutter.dart';
-import 'package:silent_moon/widgets/meditate_page/icon_container.dart';
+import 'package:silent_moon/widgets/meditate_page/icon_row.dart';
 import 'package:silent_moon/widgets/meditate_page/play_container.dart';
-
-const List<IconData> icons = [
-  FontAwesomeIcons.algolia,
-  FontAwesomeIcons.heart,
-  FontAwesomeIcons.faceFrown,
-  FontAwesomeIcons.moon,
-  FontAwesomeIcons.babyCarriage,
-];
-const List<String> texts = ["All", "Romantic", "Anxious", "Sleep", "Kids"];
 
 class MeditatePage extends StatefulWidget {
   const MeditatePage({super.key});
@@ -20,7 +10,6 @@ class MeditatePage extends StatefulWidget {
 }
 
 class _MeditatePageState extends State<MeditatePage> {
-  int iconIndex = 0;
   @override
   Widget build(BuildContext context) {
     return SafeArea(
@@ -30,6 +19,7 @@ class _MeditatePageState extends State<MeditatePage> {
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.center,
               children: [
+                // upper text
                 Container(
                   margin: EdgeInsets.only(top: 30, left: 20, right: 20),
 
@@ -52,36 +42,14 @@ class _MeditatePageState extends State<MeditatePage> {
                     ),
                   ),
                 ),
-                Container(
-                  margin: EdgeInsets.symmetric(vertical: 12),
-                  height: 0,
-                  child: ListView.builder(
-                    itemCount: 0,
-                    itemBuilder: (context, index) => Placeholder(),
-                  ),
-                ),
-                SizedBox(
-                  height: 100,
-                  child: ListView.builder(
-                    scrollDirection: Axis.horizontal,
-                    itemCount: icons.length,
-                    itemBuilder:
-                        (context, index) => IconContainer(
-                          icon: icons[index],
-                          text: texts[index],
-                          isActive: index == iconIndex,
-                          onPress: () {
-                            setState(() {
-                              iconIndex = index;
-                            });
-                          },
-                        ),
-                  ),
-                ),
+                // the upper row that has icons
+                IconRow(),
+                // container player for some song
                 Container(
                   margin: EdgeInsets.only(left: 20, right: 20),
                   child: PlayContainer(),
                 ),
+                // list of colored containers
                 Container(
                   margin: EdgeInsets.only(left: 20, right: 20),
                   child: Row(

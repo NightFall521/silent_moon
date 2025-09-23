@@ -3,9 +3,10 @@ import 'package:flutter/material.dart';
 import 'package:silent_moon/pages/login/main/datetime_selection_page.dart';
 import 'package:silent_moon/pages/login/main/welcome_page.dart';
 import 'package:silent_moon/pages/login/signup_page.dart';
+import 'package:silent_moon/widgets/buttons/back_arrow_button.dart';
 import 'package:silent_moon/widgets/buttons/button.dart';
 import 'package:silent_moon/widgets/buttons/button_with_icon.dart';
-import 'package:silent_moon/widgets/text_field.dart';
+import 'package:silent_moon/widgets/misc/text_field.dart';
 
 class LoginPage extends StatelessWidget {
   const LoginPage({super.key});
@@ -19,21 +20,7 @@ class LoginPage extends StatelessWidget {
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.center,
             children: [
-              Align(
-                alignment: Alignment.centerLeft,
-                child: IconButton(
-                  onPressed: () {
-                    Navigator.pop(context);
-                  },
-                  style: IconButton.styleFrom(
-                    shape: CircleBorder(
-                      side: BorderSide(color: Colors.black12),
-                    ),
-                    fixedSize: Size(55, 55),
-                  ),
-                  icon: Icon(Icons.arrow_back),
-                ),
-              ),
+              BackArrowButton(),
               Expanded(
                 flex: 10,
                 child: Text(
@@ -41,17 +28,21 @@ class LoginPage extends StatelessWidget {
                   style: TextStyle(fontWeight: FontWeight.bold, fontSize: 28),
                 ),
               ),
+              //buttons
               ButtonWithIcon(
                 text: "CONTINUE WITH FACEBOOK",
                 color: Color(0xFF7583CA),
                 logoPath: "assets/logos/facebook.svg",
               ),
+
               ButtonWithIcon(
                 text: "CONTINUE WITH GOOGLE",
                 color: Colors.white54,
                 textColor: Colors.black,
                 logoPath: "assets/logos/google.svg",
               ),
+
+              //login with email
               Expanded(
                 flex: 8,
                 child: Center(
@@ -66,8 +57,11 @@ class LoginPage extends StatelessWidget {
                   ),
                 ),
               ),
+
+              //fields
               TextFieldWidget(hintText: "Email address"),
               TextFieldWidget(hintText: "Password", isPassword: true),
+
               Padding(
                 padding: const EdgeInsets.symmetric(vertical: 20.0),
                 child: Button(
@@ -80,9 +74,10 @@ class LoginPage extends StatelessWidget {
                   },
                 ),
               ),
+
               TextButton(
                 onPressed: () {
-                  // ! just for testing screens
+                  // ! just for testing screens, should be moved later
                   Navigator.of(context).push(
                     MaterialPageRoute(
                       builder: (context) => DatetimeSelectionPage(),

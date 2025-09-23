@@ -1,6 +1,11 @@
 import 'package:flutter/material.dart';
 import 'package:silent_moon/core/topic.dart';
 
+// this page should be shown after signup to customize the experience
+
+// the topics cards here are complete svgs with inkwell widget just
+// for simplicity of the import from figma, did them in the right way
+// in the main screens
 class TopicsPage extends StatelessWidget {
   const TopicsPage({super.key});
 
@@ -53,7 +58,10 @@ class TopicsPage extends StatelessWidget {
                       spacing: 21,
                       children: [
                         for (int i = 1; i < topics.length; i += 2)
-                          Image.asset(topics[i].picPath), // odd indices
+                          InkWell(
+                            onTap: () {},
+                            child: Image.asset(topics[i].picPath),
+                          ), // odd indices
                       ],
                     ),
                   ),

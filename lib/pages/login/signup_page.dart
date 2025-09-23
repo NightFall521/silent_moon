@@ -1,9 +1,10 @@
 import 'package:flutter/gestures.dart';
 import 'package:flutter/material.dart';
 import 'package:silent_moon/pages/login/main/topics_page.dart';
+import 'package:silent_moon/widgets/buttons/back_arrow_button.dart';
 import 'package:silent_moon/widgets/buttons/button.dart';
 import 'package:silent_moon/widgets/buttons/button_with_icon.dart';
-import 'package:silent_moon/widgets/text_field.dart';
+import 'package:silent_moon/widgets/misc/text_field.dart';
 
 class SignupPage extends StatelessWidget {
   const SignupPage({super.key});
@@ -17,21 +18,7 @@ class SignupPage extends StatelessWidget {
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.center,
             children: [
-              Align(
-                alignment: Alignment.centerLeft,
-                child: IconButton(
-                  onPressed: () {
-                    Navigator.pop(context);
-                  },
-                  style: IconButton.styleFrom(
-                    shape: CircleBorder(
-                      side: BorderSide(color: Colors.black12),
-                    ),
-                    fixedSize: Size(55, 55),
-                  ),
-                  icon: Icon(Icons.arrow_back),
-                ),
-              ),
+              BackArrowButton(),
               Expanded(
                 flex: 10,
                 child: Center(
@@ -41,17 +28,20 @@ class SignupPage extends StatelessWidget {
                   ),
                 ),
               ),
+              //facebook button
               ButtonWithIcon(
                 text: "CONTINUE WITH FACEBOOK",
                 color: Color(0xFF7583CA),
                 logoPath: "assets/logos/facebook.svg",
               ),
+              //google button
               ButtonWithIcon(
                 text: "CONTINUE WITH GOOGLE",
                 color: Colors.white54,
                 textColor: Colors.black,
                 logoPath: "assets/logos/google.svg",
               ),
+
               Expanded(
                 flex: 8,
                 child: Center(
@@ -66,6 +56,8 @@ class SignupPage extends StatelessWidget {
                   ),
                 ),
               ),
+
+              //text fields
               TextFieldWidget(hintText: "Name", isSignup: true),
               TextFieldWidget(hintText: "Email address", isSignup: true),
               TextFieldWidget(
@@ -73,6 +65,7 @@ class SignupPage extends StatelessWidget {
                 isSignup: true,
                 isPassword: true,
               ),
+              // policy checkbox
               Padding(
                 padding: const EdgeInsets.symmetric(horizontal: 12.0),
                 child: Row(
@@ -106,6 +99,7 @@ class SignupPage extends StatelessWidget {
                 ),
               ),
 
+              //button
               Padding(
                 padding: const EdgeInsets.symmetric(vertical: 20.0),
                 child: Button(
