@@ -34,5 +34,5 @@ For full license details, see [Creative Commons Attribution 4.0 International](h
 ## Credits
 
 - **Design by**: [Afsar](https://www.figma.com/@imshuvo97)
-- **Flutter implementation by**: [Your Name or GitHub profile link]
+- **Flutter implementation by**: Me
 
