@@ -2,10 +2,6 @@
 
 Silent Moon application is a Flutter app Prototype that replicates the UI of the **Silent Moon Motivation App**, originally designed by [Afsar](https://www.figma.com/@imshuvo97) and licensed under **CC BY 4.0**.
 
-## Overview
-
-This project focuses on reproducing the **core user interface** of the Silent Moon app. Some screens are implemented with pixel-perfect accuracy, while others prioritize layout structure over exact visual fidelity. Overall, the replication is approximately **90% similar** to the original design.
-
 ## Features
 
 - Flutter implementation of multiple Silent Moon screens
