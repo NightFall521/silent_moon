@@ -6,7 +6,7 @@ Silent Moon application is a Flutter app Prototype that replicates the UI of the
 
 - Flutter implementation of multiple Silent Moon screens
 - Clean and modular code structure
-- Uses Flutter's flexible layout system for responsive designs
+- Uses Flutter's flexible layout system for responsive design
 
 ## Screenshots
 [screenshots](https://drive.google.com/drive/folders/1Y4KjYlnwlD8DtyMpfwx8CspJ6MyNUdmw?usp=drive_link)
